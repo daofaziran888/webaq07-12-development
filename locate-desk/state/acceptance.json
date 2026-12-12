@@ -1,0 +1,306 @@
+{
+  "now": 1797035678473,
+  "editions": [
+    {
+      "id": "2bc9ebbb-45a0-490f-95a0-45ebbc77ffcd",
+      "editionId": "sci-2026a",
+      "label": "科学印次（2026 自有构建）",
+      "buildId": "build-1797035376548",
+      "publicRoot": "/r/sci-2026a/",
+      "publicFiles": 6,
+      "privateMaps": 3,
+      "registeredAt": "2026-12-12T00:29:38.409Z",
+      "proof": {
+        "publicFileCount": 6,
+        "privateMapCount": 3,
+        "publicHasSourceMappingUrl": false,
+        "receiptSha": null
+      }
+    },
+    {
+      "id": "9af3869a-04a4-4716-ad87-d77c605c7d21",
+      "editionId": "math-2026a",
+      "label": "数学印次（2026 自有构建）",
+      "buildId": "build-1797035376548",
+      "publicRoot": "/r/math-2026a/",
+      "publicFiles": 6,
+      "privateMaps": 3,
+      "registeredAt": "2026-12-12T00:29:38.412Z",
+      "proof": {
+        "publicFileCount": 6,
+        "privateMapCount": 3,
+        "publicHasSourceMappingUrl": false,
+        "receiptSha": null
+      }
+    },
+    {
+      "id": "200119a9-5d08-489b-861d-f7958bac4fd7",
+      "editionId": "sci-2019old",
+      "label": "旧科学印次（仅原发布回执）",
+      "buildId": "build-1797035376548",
+      "publicRoot": "/r/sci-2019old/",
+      "publicFiles": 6,
+      "privateMaps": 3,
+      "registeredAt": "2026-12-12T00:34:38.473Z",
+      "recognized": true,
+      "proof": {
+        "publicFileCount": 6,
+        "privateMapCount": 3,
+        "publicHasSourceMappingUrl": false,
+        "receiptSha": null
+      }
+    }
+  ],
+  "applications": [
+    {
+      "id": "APP-001",
+      "school": "虚构·格物中学",
+      "subject": "科学/数学",
+      "summary": "同坐标报修，按各自印次核对归属",
+      "status": "重开办理中",
+      "createdAt": "2026-12-12T00:29:38.419Z",
+      "reopenedAt": "2026-12-12T00:34:38.473Z",
+      "reportIds": [
+        "b25a901f-bb3a-483b-8738-66829b0059b5",
+        "e5b546cb-166b-40bc-89a8-fc0cf24a7db9"
+      ]
+    },
+    {
+      "id": "APP-002",
+      "school": "虚构·格物中学",
+      "subject": "科学（旧印次）",
+      "summary": "旧印次补认后按当次委托定位",
+      "status": "待办理",
+      "createdAt": "2026-12-12T00:34:38.473Z",
+      "reopenedAt": null,
+      "reportIds": [
+        "4cb261ec-a002-4631-9f86-09726eeeb269"
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "id": "b25a901f-bb3a-483b-8738-66829b0059b5",
+      "applicationId": "APP-001",
+      "editionId": "sci-2026a",
+      "scriptPath": "assets/app-CX5VmhxY.js",
+      "line": 1,
+      "column": 49,
+      "createdAt": "2026-12-12T00:29:38.419Z"
+    },
+    {
+      "id": "e5b546cb-166b-40bc-89a8-fc0cf24a7db9",
+      "applicationId": "APP-001",
+      "editionId": "math-2026a",
+      "scriptPath": "assets/app-CX5VmhxY.js",
+      "line": 1,
+      "column": 49,
+      "createdAt": "2026-12-12T00:29:38.419Z"
+    },
+    {
+      "id": "4cb261ec-a002-4631-9f86-09726eeeb269",
+      "applicationId": "APP-002",
+      "editionId": "sci-2019old",
+      "scriptPath": "assets/app-CX5VmhxY.js",
+      "line": 1,
+      "column": 49,
+      "createdAt": "2026-12-12T00:34:38.473Z"
+    }
+  ],
+  "warrants": [
+    {
+      "id": "WRT-001",
+      "editionId": "sci-2026a",
+      "scope": "按印次受理的私有诊断",
+      "status": "到期",
+      "grantedAt": "2026-12-12T00:29:38.424Z",
+      "expiresAt": 1797035498424,
+      "expiredAt": 1797035678473
+    },
+    {
+      "id": "WRT-002",
+      "editionId": "math-2026a",
+      "scope": "按印次受理的私有诊断",
+      "status": "有效",
+      "grantedAt": "2026-12-12T00:34:38.473Z",
+      "expiresAt": 1799627678473,
+      "expiredAt": null
+    },
+    {
+      "id": "WRT-003",
+      "editionId": "sci-2019old",
+      "scope": "按印次受理的私有诊断",
+      "status": "有效",
+      "grantedAt": "2026-12-12T00:34:38.473Z",
+      "expiresAt": 1799627678473,
+      "expiredAt": null
+    }
+  ],
+  "locateOrders": [
+    {
+      "id": "LOC-001",
+      "reportId": "b25a901f-bb3a-483b-8738-66829b0059b5",
+      "applicationId": "APP-001",
+      "editionId": "sci-2026a",
+      "warrantId": "WRT-001",
+      "scriptPath": "assets/app-CX5VmhxY.js",
+      "line": 1,
+      "column": 49,
+      "source": "../../node_modules/@vue/shared/dist/shared.esm-bundler.js",
+      "sourceLine": 1,
+      "sourceColumn": 1,
+      "evidence": "90ce98b3dd9e4d4b69d2b4cb13a44af3368b163cae458f4b4658555fad7ded1e",
+      "issuedAt": "2026-12-12T00:29:38.464Z"
+    },
+    {
+      "id": "LOC-002",
+      "reportId": "e5b546cb-166b-40bc-89a8-fc0cf24a7db9",
+      "applicationId": "APP-001",
+      "editionId": "math-2026a",
+      "warrantId": "WRT-002",
+      "scriptPath": "assets/app-CX5VmhxY.js",
+      "line": 1,
+      "column": 49,
+      "source": "../../node_modules/@vue/shared/dist/shared.esm-bundler.js",
+      "sourceLine": 1,
+      "sourceColumn": 1,
+      "evidence": "fa5532b06216fa7238724b7e436432a40a24d738229c5652ace5a17b1487f03f",
+      "issuedAt": "2026-12-12T00:34:38.473Z"
+    },
+    {
+      "id": "LOC-003",
+      "reportId": "4cb261ec-a002-4631-9f86-09726eeeb269",
+      "applicationId": "APP-002",
+      "editionId": "sci-2019old",
+      "warrantId": "WRT-003",
+      "scriptPath": "assets/app-CX5VmhxY.js",
+      "line": 1,
+      "column": 49,
+      "source": "../../node_modules/@vue/shared/dist/shared.esm-bundler.js",
+      "sourceLine": 1,
+      "sourceColumn": 1,
+      "evidence": "ab4637e6341fa293bfad3b118d43ebbd1e214d77be3e53a68a5fb4ea78b10332",
+      "issuedAt": "2026-12-12T00:34:38.473Z"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "RCP-001",
+      "orderId": "LOC-001",
+      "reportId": "b25a901f-bb3a-483b-8738-66829b0059b5",
+      "applicationId": "APP-001",
+      "editionId": "sci-2026a",
+      "warrantId": "WRT-001",
+      "kind": "按印次受理的私有诊断回执",
+      "crew": "维修班",
+      "source": "../../node_modules/@vue/shared/dist/shared.esm-bundler.js",
+      "sourceLine": 1,
+      "sourceColumn": 1,
+      "scriptPath": "assets/app-CX5VmhxY.js",
+      "line": 1,
+      "column": 49,
+      "evidence": "90ce98b3dd9e4d4b69d2b4cb13a44af3368b163cae458f4b4658555fad7ded1e",
+      "status": "已签收",
+      "signedAt": "2026-12-12T00:29:38.471Z",
+      "signedBy": "维修班·周师傅",
+      "noticeAt": "2026-12-12T00:34:38.473Z",
+      "createdAt": "2026-12-12T00:29:38.468Z"
+    },
+    {
+      "id": "RCP-002",
+      "orderId": "LOC-002",
+      "reportId": "e5b546cb-166b-40bc-89a8-fc0cf24a7db9",
+      "applicationId": "APP-001",
+      "editionId": "math-2026a",
+      "warrantId": "WRT-002",
+      "kind": "按印次受理的私有诊断回执",
+      "crew": "维修班",
+      "source": "../../node_modules/@vue/shared/dist/shared.esm-bundler.js",
+      "sourceLine": 1,
+      "sourceColumn": 1,
+      "scriptPath": "assets/app-CX5VmhxY.js",
+      "line": 1,
+      "column": 49,
+      "evidence": "fa5532b06216fa7238724b7e436432a40a24d738229c5652ace5a17b1487f03f",
+      "status": "已签收",
+      "signedAt": "2026-12-12T00:34:38.473Z",
+      "signedBy": "维修班·周师傅",
+      "noticeAt": null,
+      "createdAt": "2026-12-12T00:34:38.473Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "b3a3335a-4120-4365-9d12-f864f7d7c5c6",
+      "kind": "回查",
+      "receiptId": "RCP-001",
+      "evidence": "90ce98b3dd9e4d4b69d2b4cb13a44af3368b163cae458f4b4658555fad7ded1e",
+      "operator": "值班员",
+      "note": "重开原申请回查已签收接修记录",
+      "at": "2026-12-12T00:34:38.473Z"
+    },
+    {
+      "id": "aa81ea05-c359-418a-8bee-9adbfc42404b",
+      "kind": "回查",
+      "receiptId": "RCP-001",
+      "evidence": "90ce98b3dd9e4d4b69d2b4cb13a44af3368b163cae458f4b4658555fad7ded1e",
+      "operator": "值班员·吴老师",
+      "note": "值班员凭签收记录办成续办",
+      "at": "2026-12-12T00:34:38.473Z"
+    },
+    {
+      "id": "9517563b-1de3-452f-8334-10720c8cec49",
+      "kind": "续办-值班员径办",
+      "receiptId": "RCP-001",
+      "evidence": "90ce98b3dd9e4d4b69d2b4cb13a44af3368b163cae458f4b4658555fad7ded1e",
+      "status": "可回查原回执",
+      "operator": "值班员·吴老师",
+      "at": "2026-12-12T00:34:38.473Z"
+    },
+    {
+      "id": "f5aa2445-9498-4eb8-863d-36af62fd11cc",
+      "kind": "续办-维修班报回",
+      "receiptId": "RCP-001",
+      "evidence": "90ce98b3dd9e4d4b69d2b4cb13a44af3368b163cae458f4b4658555fad7ded1e",
+      "status": "已确认",
+      "operator": "值班员",
+      "at": "2026-12-12T00:34:38.473Z",
+      "confirmedAt": "2026-12-12T00:34:38.473Z",
+      "confirmedBy": "维修班·周师傅"
+    },
+    {
+      "id": "7d88961c-98ff-4384-aba8-e725c85376fc",
+      "kind": "接班人核查",
+      "applicationId": "APP-001",
+      "successor": "接班维修员·郑师傅",
+      "takeOver": false,
+      "perReport": [
+        {
+          "reportId": "b25a901f-bb3a-483b-8738-66829b0059b5",
+          "editionId": "sci-2026a",
+          "hasActiveWarrant": false,
+          "warrantId": null,
+          "receiptId": "RCP-001",
+          "receiptStatus": "已签收",
+          "canTakeOver": false
+        },
+        {
+          "reportId": "e5b546cb-166b-40bc-89a8-fc0cf24a7db9",
+          "editionId": "math-2026a",
+          "hasActiveWarrant": true,
+          "warrantId": "WRT-002",
+          "receiptId": "RCP-002",
+          "receiptStatus": "已签收",
+          "canTakeOver": true
+        }
+      ],
+      "at": "2026-12-12T00:34:38.473Z"
+    }
+  ],
+  "counters": {
+    "application": 2,
+    "warrant": 3,
+    "order": 3,
+    "receipt": 2
+  }
+}

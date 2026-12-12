@@ -1,0 +1,35 @@
+:root {
+  --blue: #1f56b8;
+  --bg: #f4f6fa;
+  --line: #d7dde8;
+  --private: #b42318;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; background: var(--bg); color: #1c2430; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; background: #10244e; color: #fff; flex-wrap: wrap; gap: 8px; }
+.topbar h1 { font-size: 18px; margin: 0; }
+.clock { display: flex; gap: 8px; align-items: center; font-size: 13px; flex-wrap: wrap; }
+.clock input { width: 240px; padding: 4px 8px; }
+.clock a { color: #9ec1ff; }
+.tabs { display: flex; gap: 4px; padding: 10px 16px 0; flex-wrap: wrap; }
+.tabs button { border: 1px solid var(--line); background: #fff; padding: 8px 14px; cursor: pointer; border-radius: 8px 8px 0 0; }
+.tabs button.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+main { padding: 18px 20px 60px; }
+h2 { font-size: 17px; }
+h3 { font-size: 15px; margin-top: 22px; }
+.hint { color: #556070; font-size: 13px; background: #eef3ff; border-left: 4px solid var(--blue); padding: 8px 12px; }
+table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); font-size: 13px; }
+th, td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
+th { background: #eef1f6; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin: 12px 0; display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+.card label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+input, select { padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; min-width: 160px; }
+button { padding: 6px 12px; border-radius: 6px; border: 1px solid var(--blue); background: #fff; color: var(--blue); cursor: pointer; }
+button:hover { background: #eef3ff; }
+.report-draft { display: flex; gap: 10px; width: 100%; flex-wrap: wrap; align-items: flex-end; padding: 8px; background: #f8fafd; border-radius: 8px; }
+#flash { min-height: 22px; font-weight: 600; }
+#flash.ok { color: #117a37; }
+#flash.err, .err-text { color: var(--private); }
+.private { color: var(--private); }
+pre { background: #10244e; color: #d8e4ff; padding: 14px; border-radius: 8px; overflow: auto; font-size: 12px; }
+a { color: var(--blue); }

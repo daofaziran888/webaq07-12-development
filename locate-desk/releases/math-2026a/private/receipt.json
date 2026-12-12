@@ -1,0 +1,75 @@
+{
+  "edition": "math-2026a",
+  "label": "数学印次（2026 自有构建）",
+  "subject": "数学",
+  "legacy": false,
+  "buildId": "build-1797035376548",
+  "sameBuild": [
+    "sci-2026a",
+    "math-2026a"
+  ],
+  "proof": {
+    "publicFileCount": 6,
+    "privateMapCount": 3,
+    "publicHasSourceMappingUrl": false,
+    "receiptSha": null
+  },
+  "deployed": [
+    {
+      "path": "assets/app-CX5VmhxY.js",
+      "bytes": 161081,
+      "sha256": "e2741841e77dc0fa973e4ebf5d0db6058fb64bf16cdb6ca672c40b6fa97f9d68"
+    },
+    {
+      "path": "assets/app-D1h7jfxS.css",
+      "bytes": 9434,
+      "sha256": "2dc108051812249582b7b06a1f2bd7eef33efd3991bd902b6c78f47b4ee1794e"
+    },
+    {
+      "path": "assets/desk-DDY6u7uB.js",
+      "bytes": 731,
+      "sha256": "bce0f257919f4335674b10094a0b98fff7d0ee91684e3e837082fa251655643f"
+    },
+    {
+      "path": "assets/modulepreload-polyfill-B5Qt9EMX.js",
+      "bytes": 711,
+      "sha256": "d2a32840421496e872ade591618d2fa5c33797605d1aec04301717e5a90757d0"
+    },
+    {
+      "path": "desk.html",
+      "bytes": 612,
+      "sha256": "ee17c0ce106e789b987957ad92be98dffcf4f426aea12b94551ecbfc5b3f935b"
+    },
+    {
+      "path": "index.html",
+      "bytes": 554,
+      "sha256": "cb0f6436502b7ae9f78045595bbe3c69a67fe75d7fd5f7b7d27d3c769d0b7791"
+    }
+  ],
+  "maps": [
+    {
+      "path": "assets/app-CX5VmhxY.js.map",
+      "bytes": 924828,
+      "sha256": "c151184b742b739b656d92e92747f2ca716ade941e942712ea01299c33d04c04"
+    },
+    {
+      "path": "assets/desk-DDY6u7uB.js.map",
+      "bytes": 1941,
+      "sha256": "eb0022563de186a5d26e26edc4acc62ac9d02bba4ac3d5f228dbfb84c9158693"
+    },
+    {
+      "path": "assets/modulepreload-polyfill-B5Qt9EMX.js.map",
+      "bytes": 115,
+      "sha256": "c9c3b703479907e6c487d5835bbbc82c9f623643700dfcc648ec158790947c76"
+    }
+  ],
+  "coordinate": {
+    "scriptPath": "assets/app-CX5VmhxY.js",
+    "line": 1,
+    "column": 49,
+    "source": "../../node_modules/@vue/shared/dist/shared.esm-bundler.js",
+    "sourceLine": 1,
+    "sourceColumn": 1
+  },
+  "issuedAt": "2026-12-12T00:29:38.156Z"
+}

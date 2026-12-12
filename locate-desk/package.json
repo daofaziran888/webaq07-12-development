@@ -1,0 +1,13 @@
+{
+  "name": "locate-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "按印次核对诊断委托权限的私有定位办理台（公开根 + 受控私有 sourcemap 定位）",
+  "scripts": {
+    "build-publish": "node build-publish.mjs",
+    "serve": "node server.mjs",
+    "acceptance": "node test/acceptance.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

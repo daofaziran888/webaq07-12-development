@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>私有定位办理台 · 按印次核对诊断委托</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>私有定位办理台</h1>
+  <div class="clock">
+    <span>办理时钟：<b id="clock">—</b></span>
+    <input id="clockIso" type="text" placeholder="ISO 时间，用于推进到期/迟到提示">
+    <button data-act="clock-set">推进时钟</button>
+    <button data-act="clock-reset">恢复实时</button>
+    <a href="/summary" target="_blank">学校报修摘要（公开口径）</a>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button data-tab="editions" class="active">① 印次发布登记</button>
+  <button data-tab="applications">② 报修申请</button>
+  <button data-tab="warrants">③ 诊断委托</button>
+  <button data-tab="locate">④ 私有定位办理（按印次核对委托）</button>
+  <button data-tab="reviews">⑤ 回查 / 续办 / 交接</button>
+  <button data-tab="summary">⑥ 公开摘要核验</button>
+</nav>
+
+<main>
+  <p id="flash" role="status"></p>
+
+  <section data-pane="editions">
+    <h2>印次发布登记</h2>
+    <p class="hint">维护命令可各自定位已签发印次；公开页面不随附映射。登记后才能为该印次开具维修定位单。</p>
+    <table><thead><tr><th>印次编号</th><th>名称</th><th>构建号</th><th>公开根</th><th>公开文件/私有映射</th><th>登记状态</th><th>办理</th></tr></thead>
+      <tbody id="editionRows"></tbody></table>
+  </section>
+
+  <section data-pane="applications" hidden>
+    <h2>报修申请（同一申请可挂多印次同坐标报修）</h2>
+    <form id="appForm" class="card">
+      <label>学校 <input name="school" value="虚构·格物中学" required></label>
+      <label>学科 <input name="subject" value="科学/数学" required></label>
+      <label>摘要 <input name="summary" value="同坐标报修：公开脚本运行点需要源码定位" required></label>
+      <div id="reportRows"></div>
+      <button type="button" id="addReport">增加一笔报修</button>
+      <button type="submit">提交申请</button>
+    </form>
+    <table><thead><tr><th>申请号</th><th>学校/学科</th><th>状态</th><th>报修（印次/公开脚本/行列）</th><th>办理</th></tr></thead>
+      <tbody id="appRows"></tbody></table>
+  </section>
+
+  <section data-pane="warrants" hidden>
+    <h2>诊断委托授权</h2>
+    <form id="warrantForm" class="card">
+      <label>印次 <select name="editionId" id="warrantEdition"></select></label>
+      <label>委托范围 <input name="scope" value="按印次受理的私有诊断"></label>
+      <button type="submit">批准委托</button>
+    </form>
+    <table><thead><tr><th>委托号</th><th>绑定印次</th><th>状态</th><th>授权时间</th><th>到期时间</th><th>办理</th></tr></thead>
+      <tbody id="warrantRows"></tbody></table>
+  </section>
+
+  <section data-pane="locate" hidden>
+    <h2>私有定位办理入口</h2>
+    <p class="hint">按印次核对：报修归属印次、委托绑定印次、发布回执印次三者一致且委托有效，才开具维修定位单；
+      委托到期后只能回查已接修历史，不能新发该印次源码位置。</p>
+    <form id="locateForm" class="card">
+      <label>报修 <select name="reportId" id="locateReport"></select></label>
+      <label>本次委托 <select name="warrantId" id="locateWarrant"></select></label>
+      <button type="submit">核对委托并开具维修定位单</button>
+    </form>
+    <h3>维修定位单（私有源码位置仅在此出现）</h3>
+    <table><thead><tr><th>定位单号</th><th>印次</th><th>委托</th><th>公开脚本@行列</th><th>源码位置（私有）</th><th>证据</th></tr></thead>
+      <tbody id="orderRows"></tbody></table>
+    <h3>按印次受理的私有诊断回执</h3>
+    <table><thead><tr><th>回执号</th><th>印次</th><th>状态</th><th>签收人/时间</th><th>完成提示</th><th>办理</th></tr></thead>
+      <tbody id="receiptRows"></tbody></table>
+  </section>
+
+  <section data-pane="reviews" hidden>
+    <h2>原申请回查 / 续办 / 接班人核查</h2>
+    <div class="card">
+      <label>选择申请 <select id="reviewApp"></select></label>
+      <button data-act="reopen">维修班重开原申请</button>
+      <button data-act="handover">接班人从另一入口核查委托权限</button>
+    </div>
+    <h3>该申请下的接修回执与回查</h3>
+    <div id="reviewDetail" class="card"></div>
+    <h3>续办记录</h3>
+    <table><thead><tr><th>类型</th><th>回执</th><th>状态</th><th>经办人/时间</th><th>办理</th></tr></thead>
+      <tbody id="renewRows"></tbody></table>
+    <h3>交接核查记录</h3>
+    <table><thead><tr><th>时间</th><th>接班人</th><th>能否接手</th><th>逐印次核查</th></tr></thead>
+      <tbody id="handoverRows"></tbody></table>
+  </section>
+
+  <section data-pane="summary" hidden>
+    <h2>公开核验</h2>
+    <p class="hint">学校摘要只显示印次、公开脚本位置和办理状态；私有源码位置不出现。两个公开根均应能加载应用且取不到调试映射。</p>
+    <pre id="summaryBox"></pre>
+    <div id="publicLinks"></div>
+  </section>
+</main>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
